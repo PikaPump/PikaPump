@@ -2,7 +2,7 @@
 
 PikaBot is a transparent creator-fee treasury bot for Pika Pump. It can claim creator fees, use a capped percentage of available SOL for scheduled buybacks, and send purchased tokens to a public vault wallet.
 
-## Public wording
+## PikaBot
 
 
 > PikaBot is a transparent treasury reinvestment system. Creator fees may be periodically used for buybacks, and acquired tokens may be sent to a public vault wallet. There are no promises, no guaranteed floor, and no hidden trading.
